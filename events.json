@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T04:59:43Z",
+ "generatedAt": "2026-12-11T05:02:10Z",
  "events": [
   {
    "area": "광화문",
@@ -6832,6 +6832,25 @@
    "url": "https://local.runmore.dev/yongin/events/2026-12",
    "venue": "용인시문예회관 처인홀",
    "id": "yi-wonsam-wind-7-20261229"
+  },
+  {
+   "area": "용인 수지",
+   "category": "culture",
+   "end": "2027-01-06",
+   "firstSeen": "2026-12-11T05:20:00Z",
+   "highlight": false,
+   "home": true,
+   "reservation": "전석 무료 — 용인문화재단 공연 페이지 댓글이벤트로 12/16(수) 14:00부터 선착순 신청(로그인 필요, 용인시민 한정 1인 2매). 당일 18:00부터 신분증 지참 후 티켓 수령",
+   "reservationOpen": "2026-12-16T14:00",
+   "reservationUrl": "https://www.yicf.or.kr/main/show/view.do?show_type=perform&viewType=img&SHOW_IDX=17031",
+   "scope": "local",
+   "start": "2027-01-06",
+   "summary": "용인문화재단 신년음악회 (1/6 수 19:30, 100분, 전석 무료·사전예약, 초등학생 이상)",
+   "title": "2027년 용인문화재단 신년음악회 〈다시, 시작〉",
+   "updated": "2026-12-11T05:20:00Z",
+   "url": "https://www.yongin.go.kr/partInfo/cultureArt/BD_selectCultureArt.do?q_showIdx=17031&q_year=2027&q_month=01",
+   "venue": "용인포은아트홀",
+   "id": "yi-yicf-newyear-concert-20270106"
   },
   {
    "area": "용인 기흥",
