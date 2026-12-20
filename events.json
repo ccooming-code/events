@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T23:23:00Z",
+ "generatedAt": "2026-12-20T23:25:56Z",
  "events": [
   {
    "area": "광화문",
@@ -1057,6 +1057,25 @@
    "url": "https://www.gjcity.go.kr/portal/bbs/view.do?bIdx=348860&ptIdx=24&mId=0201030100",
    "venue": "광주시문화예술의전당 남한산성홀",
    "id": "gj-nutcracker-jeonghyungil-ballet-2026"
+  },
+  {
+   "area": "광주 경안",
+   "category": "culture",
+   "end": "2027-01-31",
+   "firstSeen": "2026-12-20T23:40:00Z",
+   "highlight": false,
+   "home": true,
+   "reservation": "확인 필요 (사전예약 안내 없음, 현장 이용 — 요금은 광주시 블로그 공지 확인)",
+   "reservationOpen": "",
+   "reservationUrl": "",
+   "scope": "local",
+   "start": "2026-12-25",
+   "summary": "튜브 썰매장·야외 스케이트장(스케이트·헬멧·보호대 대여), 화~일 10:00~17:00 (월 휴관), 12/23 개장식 예정. 이용료는 공지 미기재",
+   "title": "광주시 사계절 썰매장·야외 아이스링크장 (2026-27 겨울)",
+   "updated": "2026-12-20T23:40:00Z",
+   "url": "https://www.instagram.com/p/DhEn0eIvfET/",
+   "venue": "광주시워터파크 야외시설 (청석로 73)",
+   "id": "gj-waterpark-sledding-icerink-2026"
   },
   {
    "area": "광주 송정",
@@ -6407,6 +6426,25 @@
    "url": "https://www.yongin.go.kr/partInfo/cultureArt/BD_selectCultureArt.do?q_showIdx=16632&q_year=2026&q_month=12",
    "venue": "용인포은아트갤러리",
    "id": "yi-poeun-gallery-moment-time-stays-202612"
+  },
+  {
+   "area": "용인 수지",
+   "category": "culture",
+   "end": "2027-01-17",
+   "firstSeen": "2026-12-20T23:40:00Z",
+   "highlight": false,
+   "home": true,
+   "reservation": "NOL티켓 예매, 현재 '예매대기'(오픈 일시 미공개). 관람 전일 17시(일요일 공연은 전일 11시)까지 예매 (문의 1566-6551)",
+   "reservationOpen": "",
+   "reservationUrl": "https://nol.yanolja.com/ticket/products/26017130",
+   "scope": "local",
+   "start": "2027-01-16",
+   "summary": "1/16(토)·1/17(일) 11:00·14:00·16:30 (총 6회), 80분, 만 24개월 이상, 1층 R석 77,000원·2층 S석 66,000원",
+   "title": "가족뮤지컬 〈뽀로로와 타요 : 올스타 어드벤처〉 - 용인",
+   "updated": "2026-12-20T23:40:00Z",
+   "url": "https://www.yongin.go.kr/partInfo/cultureArt/BD_selectCultureArt.do?q_showIdx=17035&q_year=2027&q_month=01",
+   "venue": "용인포은아트홀",
+   "id": "yi-pororo-tayo-allstar-adventure-202701"
   },
   {
    "area": "용인 처인",
