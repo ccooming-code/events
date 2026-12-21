@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T23:25:56Z",
+ "generatedAt": "2026-12-21T03:33:11Z",
  "events": [
   {
    "area": "광화문",
@@ -5193,6 +5193,26 @@
    "url": "https://www.instagram.com/tirtir_official/p/DgoaiMjoM21/",
    "venue": "티르티르 성수 플래그십 스토어 B1 (서울 성동구 성수동)",
    "id": "store-tirtir-seongsu-holidayclearance-202612"
+  },
+  {
+   "area": "성수",
+   "category": "popup",
+   "end": "2027-01-04",
+   "endTBD": false,
+   "eventType": "store",
+   "firstSeen": "2026-12-20T23:28:56Z",
+   "highlight": false,
+   "home": false,
+   "reservation": "예약 없음, 매장 방문",
+   "reservationOpen": "",
+   "scope": "local",
+   "start": "2026-12-21",
+   "summary": "플래그십 매장 순회형 겨울 뷰티 트립. 예: 리즈다 AZIP — SNS 팔로우 시 오가나셀 클렌저 10ml, 3만원 이상 구매 시 미니 크림 랜덤 증정, 플래그십 단독 최대 45% 할인 (선착순·소진 시 변경). 1/1 일부 매장 휴무",
+   "title": "성수 윈터 뷰티 트립 — 성수이로7가길 뷰티 플래그십 5곳 연합 이벤트 (토리든·리즈다·오가나셀·힌스·라카·하트퍼센트)",
+   "updated": "2026-12-20T23:28:56Z",
+   "url": "https://www.instagram.com/lizda_official/p/DhJyBjdEYRP/",
+   "venue": "성수이로7가길 일대 뷰티 플래그십 스토어 (리즈다·오가나셀 in AZIP: 서울 성동구 성수이로7가길 20-1, 10:00–20:00)",
+   "id": "store-torriden-seongsu-winterbeautytrip-202612"
   },
   {
    "area": "수원 광교",
