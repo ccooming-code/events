@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T03:50:28Z",
+ "generatedAt": "2026-12-22T03:33:06Z",
  "events": [
   {
    "area": "광화문",
@@ -3258,25 +3258,6 @@
   {
    "area": "성수",
    "category": "popup",
-   "end": "2026-12-14",
-   "firstSeen": "2026-12-02T03:40:00Z",
-   "highlight": false,
-   "home": false,
-   "reservation": "예약 안내 없음, 영업시간 내 방문",
-   "reservationOpen": "",
-   "reservationUrl": "",
-   "scope": "local",
-   "start": "2026-11-24",
-   "summary": "병풀 밤크림 중심 스킨케어 카페 팝업 — 카카오 채널 추가 시 밤크림 20ml, 콜라보 메뉴 주문 시 본품 100ml (10:30~21시)",
-   "title": "원씽 X 413 프로젝트 팝업",
-   "updated": "2026-12-15T03:35:00Z",
-   "url": "https://popply.co.kr/popup/6886",
-   "venue": "카페 413 프로젝트 성수 1층 (성동구 아차산로13길 6)",
-   "id": "seongsu-onething-413-project-popup-202611"
-  },
-  {
-   "area": "성수",
-   "category": "popup",
    "end": "2027-02-10",
    "firstSeen": "2026-12-06T03:55:00Z",
    "highlight": false,
@@ -5227,6 +5208,25 @@
    "id": "store-musinsabeauty-hongdae-seongsu-hwanseungbbopgi-202612"
   },
   {
+   "area": "성수",
+   "category": "popup",
+   "end": "2026-12-31",
+   "endTBD": false,
+   "eventType": "store",
+   "firstSeen": "2026-12-22T01:40:00Z",
+   "highlight": false,
+   "home": false,
+   "reservation": "예약 없음, 매장 방문",
+   "scope": "local",
+   "start": "2026-12-18",
+   "summary": "모나카 가챠(협업 본품·태극당 모나카 추첨), 리플릿 미션 완료 시 모나카 증정, 구매 고객 사셰 + 3/4/7만원 이상 구매 시 향수·핸드크림·괄사 누적 증정 (한정 수량)",
+   "title": "이구어퍼스트로피 X 태극당 팝업 (무신사 뷰티 성수 매장 내)",
+   "updated": "2026-12-22T01:40:00Z",
+   "url": "https://www.instagram.com/musinsa_beauty/reel/DhO0vQcu35q/",
+   "venue": "무신사 뷰티 성수 (서울 성동구 연무장길 87), 10:00-22:00",
+   "id": "store-musinsabeauty-seongsu-29apostrophe-taegeukdang-202612"
+  },
+  {
    "area": "홍대",
    "category": "popup",
    "end": "2026-12-30",
@@ -5245,26 +5245,6 @@
    "url": "https://www.instagram.com/p/DgXCUG1ErXW/",
    "venue": "올리브영 홍대타운 (홍익로6길 57)",
    "id": "store-oliveyoung-hongdae-snature-202611"
-  },
-  {
-   "area": "성수",
-   "category": "popup",
-   "end": "2026-12-14",
-   "endTBD": false,
-   "eventType": "store",
-   "firstSeen": "2026-12-04T05:18:12Z",
-   "highlight": false,
-   "home": false,
-   "reservation": "예약 없음, 매장 방문 (12/4 14시부터, 성수 ~22시·명동역점 ~22:30)",
-   "reservationOpen": "",
-   "scope": "local",
-   "start": "2026-12-04",
-   "summary": "방문객 전원 스페셜 스티커(소진 시 종료), 포켓 에디션 구매 시 미공개 포토카드 랜덤 증정·당첨권 시 친필사인 포카/폴라로이드. 올리브영N 성수에서 포토 아트북 구매 시 대면사인회 응모(12/4 14시~12/6 18시, 30명)",
-   "title": "마크 리 [WINDMILL] 올리브영 매장 특전 팝업·대면사인회 응모",
-   "updated": "2026-12-15T03:35:00Z",
-   "url": "https://www.instagram.com/oliveyoung_official/p/DgepqJtEona/",
-   "venue": "올리브영N 성수 (서울 성동구 연무장7길 13) · 올리브영 명동역점",
-   "id": "store-oliveyoung-seongsu-myeongdong-marklee-202612"
   },
   {
    "area": "성수",
@@ -7111,25 +7091,6 @@
    "url": "https://popga.co.kr/popup/20580",
    "venue": "아이파크몰 용산점 테마파크 6층 팝콘D스퀘어",
    "id": "yongsan-mizube-no-yoru-popable-cafe-202612"
-  },
-  {
-   "area": "용산",
-   "category": "popup",
-   "end": "2026-12-14",
-   "firstSeen": "2026-12-04T03:55:00Z",
-   "highlight": false,
-   "home": false,
-   "reservation": "예약 안내 없음 (공식 X @MOAEKU2 확인)",
-   "reservationOpen": "",
-   "reservationUrl": "",
-   "scope": "local",
-   "start": "2026-12-08",
-   "summary": "신촌점 콜라보 카페 인기로 용산에 추가로 여는 굿즈 미니 팝업, 콜라보 F&B는 없음 (월~목 10:30~20:30, 금~일 21시)",
-   "title": "「당신이라면 여유롭게 안을 수 있어요」 미니 팝업 (용산)",
-   "updated": "2026-12-15T03:35:00Z",
-   "url": "https://popga.co.kr/popup/20062",
-   "venue": "아이파크몰 용산 리빙파크 6층 MOAE:KU",
-   "id": "yongsan-moaeku-yeoyu-popup-202612"
   },
   {
    "area": "용산",
