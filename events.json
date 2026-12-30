@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T03:45:09Z",
+ "generatedAt": "2026-12-30T03:47:02Z",
  "events": [
   {
    "area": "광화문",
@@ -5821,6 +5821,25 @@
    "id": "yi-gallery-wi-young-artist-contest-2026"
   },
   {
+   "area": "용인 처인",
+   "category": "culture",
+   "end": "2027-01-30",
+   "firstSeen": "2026-12-30T03:55:00Z",
+   "highlight": true,
+   "home": true,
+   "reservation": "네이버 예약으로만 예매 (12/29 14:00 오픈). 문의 강원도립극단 033-255-0496",
+   "reservationOpen": "2026-12-29T14:00",
+   "reservationUrl": "https://booking.naver.com/booking/12/bizes/1801693",
+   "scope": "local",
+   "start": "2027-01-29",
+   "summary": "100분(인터미션 없음), 초등학생 이상 — 전석 10,000원(용인시민 50% 할인)",
+   "title": "강원도립극단 가족 뮤지컬 〈109 합창단〉 - 용인",
+   "updated": "2026-12-30T03:55:00Z",
+   "url": "https://www.yongin.go.kr/partInfo/cultureArt/BD_selectCultureArt.do?q_showIdx=17037&q_year=2027&q_month=01",
+   "venue": "용인 문화예술원 큰어울마당",
+   "id": "yi-gangwon-109-choir-musical-20270129"
+  },
+  {
    "area": "용인 기흥",
    "category": "culture",
    "end": "2027-03-01",
@@ -6256,6 +6275,25 @@
    "url": "https://www.yongin.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1259&q_clCode=-1&q_bbscttSn=20261222145925133",
    "venue": "용인농촌테마파크 농경전시관 1층 스마트팜",
    "id": "yi-rural-theme-park-weekend-experience-20261226"
+  },
+  {
+   "area": "용인 처인",
+   "category": "culture",
+   "end": "2027-01-02",
+   "firstSeen": "2026-12-30T03:55:00Z",
+   "highlight": false,
+   "home": true,
+   "reservation": "예약 안내 없음, 현장 방문 (체험료 유료, 확인 필요)",
+   "reservationOpen": "",
+   "reservationUrl": "",
+   "scope": "local",
+   "start": "2027-01-02",
+   "summary": "1/2(토) 토요일만 진행, 동절기 운영 09:30~16:30 — 2027년 1월부터 체험료 유료(금액 미기재)",
+   "title": "용인농촌테마파크 1월 1째주 토요 상시체험 (자연그림아트 손가방 꾸미기·스마트팜 견학·샐러드 시식)",
+   "updated": "2026-12-30T03:55:00Z",
+   "url": "https://www.yongin.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1259&q_clCode=-1&q_bbscttSn=20261229140504936",
+   "venue": "용인농촌테마파크 종합체험관·농경전시관",
+   "id": "yi-rural-theme-park-weekend-experience-20270102"
   },
   {
    "area": "용인 수지",
